@@ -5,7 +5,7 @@
   "containers": [
     {
       "name": "zeta-ka-prueba",
-      "image": "ghcr.io/simon1494/zeta-ka:latest"
+      "image": "ghcr.io/zeta-ka-1494/zeta-ka:latest"
     }
   ]
 }

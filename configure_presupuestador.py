@@ -20,8 +20,8 @@ def configure(config_path, project_dir):
         'directory':str(project_dir), 'file':'compose.production.yaml', 'env_file':'.env.production',
         'version_variable':'PRESUPUESTADOR_VERSION', 'compatibility':'presupuestador-schema-0006',
         'services': {
-            'backend':'ghcr.io/simon1494/presupuestador-backend:latest',
-            'frontend':'ghcr.io/simon1494/presupuestador-frontend:latest',
+            'backend':'ghcr.io/zeta-ka-1494/presupuestador-backend:latest',
+            'frontend':'ghcr.io/zeta-ka-1494/presupuestador-frontend:latest',
         },
     }
     projects = config.setdefault('compose_projects',[])

@@ -121,7 +121,7 @@ Copiar `hestia.example.json` como `hestia.json`:
   "containers": [
     {
       "name": "zeta-ka-prueba",
-      "image": "ghcr.io/simon1494/zeta-ka:latest"
+      "image": "ghcr.io/zeta-ka-1494/zeta-ka:latest"
     }
   ]
 }
@@ -153,7 +153,7 @@ sudo apt-get update
 sudo apt-get install -y git python3-venv
 
 # Si todavía no existe la copia en el servidor:
-git clone https://github.com/simon1494/Hestia.git /home/server2/Hestia
+git clone https://github.com/Zeta-Ka-1494/Hestia.git /home/server2/Hestia
 cd /home/server2/Hestia
 
 # Si ya existía, entrar a esa carpeta y actualizarla con git pull --ff-only.
@@ -189,6 +189,12 @@ contenedores. Si la imagen es privada y aparece `unauthorized`, verificá que es
 directorio corresponda al login de `server2` en GHCR. Si hace falta renovar el login,
 usá `docker login ghcr.io -u simon1494` en la terminal del servidor con el token
 `read:packages` como contraseña. No guardes tokens en este repositorio.
+
+Si cambiás de namespace en GHCR, los ejemplos nuevos no modifican tu instalación.
+Guardá una copia de `hestia.json` y de los archivos Compose. Verificá que podés
+descargar la misma versión desde el nuevo origen y que coincide su digest.
+Con el monitor detenido, actualizá las rutas en ambas configuraciones y ejecutá
+`--dry-run` antes de reanudar las actualizaciones automáticas.
 
 Para aplicar una única comprobación/actualización y luego activar el servicio:
 
@@ -298,8 +304,8 @@ Para actualizar una instalación existente de Hestia en Ubuntu:
 sudo journalctl -u hestia -n 40 --no-pager
 ```
 
-La configuración agregada sigue `ghcr.io/simon1494/presupuestador-backend:latest`
-y `ghcr.io/simon1494/presupuestador-frontend:latest`, con proyecto
+La configuración agregada sigue `ghcr.io/zeta-ka-1494/presupuestador-backend:latest`
+y `ghcr.io/zeta-ka-1494/presupuestador-frontend:latest`, con proyecto
 `presupuestador-production`, archivo `compose.production.yaml` y `.env.production`.
 El despliegue mantiene etiquetas numéricas mediante `PRESUPUESTADOR_VERSION`.
 No hace falta volver a importar SQLite ni reemplazar la configuración de Serve.

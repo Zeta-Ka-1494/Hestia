@@ -9,7 +9,7 @@ import test_web
 
 class ReleaseTests(unittest.TestCase):
     def test_source_allowlist(self):
-        self.assertEqual(repository_from_source('https://github.com/simon1494/Hestia.git'), 'simon1494/Hestia')
+        self.assertEqual(repository_from_source('https://github.com/Zeta-Ka-1494/Hestia.git'), 'Zeta-Ka-1494/Hestia')
         for source in ('http://github.com/u/r', 'https://evil.test/u/r', 'https://github.com.evil.test/u/r', 'https://github.com/u/r/../../a', 'https://github.com/u/r?token=x', None):
             self.assertIsNone(repository_from_source(source))
 
